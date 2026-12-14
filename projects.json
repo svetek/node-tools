@@ -1,7 +1,5 @@
 {
     "node_name": [
-        "axelar-node",
-        "cosmoshub-node",
         "lava-node",
         "massa-node",
         "near-node",
@@ -14,19 +12,6 @@
         {
             "git_url": "https://github.com",
             "git_api_url": "https://api.github.com/repos"
-        },
-        {
-            "node_name": "axelar-node",
-            "project_name": "axelar",
-            "git_repository": "axelarnetwork/axelar-core",
-            "binary": "axelard"
-        },
-        {
-            "node_name": "cosmoshub-node",
-            "project_name": "cosmoshub",
-            "git_repository": "cosmos/gaia",
-            "binary": "gaiad",
-            "include_prerelease": true
         },
         {
             "node_name": "lava-node",
